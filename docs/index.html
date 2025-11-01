@@ -242,9 +242,9 @@
       <nav>
         <a href="#research">Research</a>
         <a href="#people">People</a>
-        <a href="#projects">Projects</a>
+       <!-- <a href="#projects">Projects</a> -->
         <a href="#publications">Publications</a>
-        <a href="#news">News</a>
+      <!--   <a href="#news">News</a> -->
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -252,27 +252,101 @@
 
   <!-- ===== Hero ===== -->
   <section class="hero" id="top">
-    <div>
-      <div class="tag">Natural Language Processing · LLMs Alignment · NLP for Social Good · Trust and Safety</div>
-      <h1>Social NLP Research Group</h1>
-      <p>
-      </p>
-    </div>
-    <div class="hero-card">
-      <h3>Highlights</h3>
-      <p class="muted">Recent acceptances, tools, and datasets from the group.</p>
-      <ul>
-        <li><strong>2025:</strong> Multimodal QA benchmark for safety-aware LLMs</li>
-        <li><strong>2025:</strong> Cross-lingual alignment toolkit (open source)</li>
-        <li><strong>2024:</strong> 3 papers at EMNLP, 1 at ACL Workshops</li>
-      </ul>
-      <!-- TODO: update with your real highlights -->
-    </div>
+    <!-- ===== Hero Section with Background Slideshow ===== -->
+<section id="hero" style="position: relative; overflow: hidden; color: #fff; text-align: center; padding: 6rem 1rem;">
+  
+  <!-- Background Slideshow Layer -->
+  <div class="hero-slideshow">
+    <div class="hero-slide" style="background-image: url('images/group1.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/group2.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/group3.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/group4.jpg');"></div>
+  </div>
+
+  <!-- Dark overlay for contrast -->
+  <div class="hero-overlay"></div>
+
+  <!-- Your Existing Hero Text -->
+  <div style="position: relative; z-index: 2;">
+    <div class="tag">Natural Language Processing · LLMs Alignment · NLP for Social Good · Trust and Safety</div>
+    <h1>Social NLP Research Group</h1>
+    <p></p>
+  </div>
+
+  <style>
+    /* Background Slideshow Base */
+    .hero-slideshow {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .hero-slide {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: heroFade 24s infinite;
+    }
+
+    /* Each slide appears for 6s before fading */
+    .hero-slide:nth-child(1) { animation-delay: 0s; }
+    .hero-slide:nth-child(2) { animation-delay: 6s; }
+    .hero-slide:nth-child(3) { animation-delay: 12s; }
+    .hero-slide:nth-child(4) { animation-delay: 18s; }
+
+    @keyframes heroFade {
+      0%   { opacity: 0; }
+      10%  { opacity: 1; }
+      25%  { opacity: 1; }
+      35%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* Overlay to keep text readable */
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 1;
+    }
+
+    /* Ensure text sits above */
+    #hero .tag, #hero h1, #hero p {
+      position: relative;
+      z-index: 2;
+      color: #fff;
+    }
+  </style>
+</section>
+
+   <div class="hero-card" style="background:#ffffff; border-radius:18px; padding:1.2rem 1.4rem; box-shadow:0 3px 8px rgba(0,0,0,0.08); border-left:5px solid #C1272D;">
+  <h3 style="color:#C1272D; font-family:'Poppins',sans-serif;">Highlights</h3>
+  <p class="muted" style="color:#5b3a3a; font-family:'Nunito Sans',sans-serif;">Recent achievements, and recognitions from our group.</p>
+  <ul style="list-style:none; padding-left:0; margin:0; color:#4b1d26; font-family:'Nunito Sans',sans-serif;">
+    <li style="margin-bottom:0.6rem;">
+      <strong style="color:#C1272D;">Sep 2025 —</strong> 🎉 Congrats to <b>Afrozah Nadeem</b> for winning the <b>Best Paper</b> and <b>Best Presentation Awards</b> at <b>CASE @ RANLP 2025</b> for her work on mitigating political stance bias in LLMs—advancing our mission to align AI with human values.
+    </li>
+    <li style="margin-bottom:0.6rem;">
+      <strong style="color:#C1272D;">Aug 2025 —</strong> 🏆 <b>10 papers</b> accepted at <b>EMNLP 2025</b> (3 Main, 4 Findings, 2 Industry Track, 1 Workshop). Congratulations to all contributors!
+    </li>
+    <li style="margin-bottom:0.6rem;">
+      <strong style="color:#C1272D;">Aug 2025 —</strong> 🎓 Two invited tutorials on <b>AI Alignment with Human Values and Preferences</b> to be delivered at <b>ALTA 2025</b> and <b>AJCAI 2025</b>.
+    </li>
+  </ul>
+</div>
   </section>
 
   <!-- ===== Research Areas ===== -->
-<section id="research" style="background: #fffdfc;">
-  <h2 class="section-title" style="text-align:center; font-size:1.8rem; color:#333; margin-bottom:2rem;">
+<section id="research" style="background: linear-gradient(180deg, #fff6f7 0%, #fdfbff 50%, #f8fff9 100%);">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; margin-bottom:2rem; font-family:'Poppins', sans-serif;">
     Research Areas
   </h2>
 
@@ -287,43 +361,40 @@
     }
 
     .research-card {
-      border-radius: 20px;
-      padding: 1.5rem;
-      color: #2e2e2e;
-      border: none;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 1.8rem 1.5rem;
+      color: #4b1d26;
+      border: 1px solid #f0f0f0;
       transition: transform 0.3s ease, box-shadow 0.3s ease;
-      background: linear-gradient(145deg, #fff, #fdfdfd);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      font-family: 'Nunito Sans', sans-serif;
     }
 
     .research-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      box-shadow: 0 8px 16px rgba(193, 39, 45, 0.15);
     }
-
-    /* Pastel ice-cream colors */
-    .research-card:nth-child(1) { background: linear-gradient(135deg, #fde2e4 0%, #fff 100%); }
-    .research-card:nth-child(2) { background: linear-gradient(135deg, #dfe7fd 0%, #fff 100%); }
-    .research-card:nth-child(3) { background: linear-gradient(135deg, #c5f6fa 0%, #fff 100%); }
-    .research-card:nth-child(4) { background: linear-gradient(135deg, #fff1e6 0%, #fff 100%); }
-    .research-card:nth-child(5) { background: linear-gradient(135deg, #e0bbf6 0%, #fff 100%); }
-    .research-card:nth-child(6) { background: linear-gradient(135deg, #e3f9e5 0%, #fff 100%); }
 
     .research-card h3 {
       margin-top: 0;
-      color: #333;
-      font-size: 1.2rem;
+      color: #C1272D; /* vibrant red */
+      font-size: 1.25rem;
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: 0.3px;
     }
 
     .research-card p {
-      color: #555;
-      font-size: 0.95rem;
-      line-height: 1.5;
+      color: #5b3a3a; /* softer text red-brown tone */
+      font-size: 0.96rem;
+      line-height: 1.55;
+      margin-top: 0.5rem;
     }
 
     .research-card i {
-      color: #444;
+      color: #D94F4F; /* lighter red accent */
       font-style: italic;
+      font-weight: 500;
     }
   </style>
 
@@ -356,35 +427,143 @@
 </section>
 
 
+
   <!-- ===== People ===== -->
-  <section id="people">
-    <h2 class="section-title">People <small>(faculty, researchers, students)</small></h2>
-    <div class="people-list">
-      <!-- TODO: replace with your actual members -->
-      <div class="person">
+<section id="people" style="background:#fffafc;">
+  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:2rem;">
+    People
+  </h2>
+
+  <style>
+    .people-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1rem 2rem;
+    }
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: #fff;
+      border-radius: 20px;
+      padding: 1rem 1.2rem;
+      border: 1px solid #f0f0f0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      font-family: 'Nunito Sans', sans-serif;
+    }
+    .person:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(193,39,45,0.15);
+    }
+    .profile-pic {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #f8d7da; /* light red placeholder */
+      flex-shrink: 0;
+      border: 2px solid #C1272D;
+      background-size: cover;
+      background-position: center;
+    }
+    .person-info {
+      flex: 1;
+    }
+    .role {
+      color: #C1272D;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+      letter-spacing: 0.05em;
+    }
+    .person-info h4 {
+      margin: 0 0 0.1rem;
+      font-family: 'Poppins', sans-serif;
+      color: #2b2b2b;
+      font-size: 1.05rem;
+    }
+    .person-info p {
+      color: #5b3a3a;
+      font-size: 0.9rem;
+      line-height: 1.4;
+      margin: 0;
+    }
+  </style>
+
+  <div class="people-list">
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
         <div class="role">Faculty Lead</div>
-        <h4>Prof. / Dr. Your Name</h4>
-        <p class="muted">NLP, LLMs, Safety · Affiliation</p>
-      </div>
-      <div class="person">
-        <div class="role">Research Fellow</div>
-        <h4>Researcher Name</h4>
-        <p class="muted">Multimodal QA, VLMs</p>
-      </div>
-      <div class="person">
-        <div class="role">PhD Student</div>
-        <h4>Student Name</h4>
-        <p class="muted">Alignment & Evaluation</p>
-      </div>
-      <div class="person">
-        <div class="role">Collaborator</div>
-        <h4>External Collaborator</h4>
-        <p class="muted">XYZ University / Industry</p>
+        <h4>Dr. Usman Naseem</h4>
+        <p>Macquarie University, Australia</p>
       </div>
     </div>
-  </section>
 
-  <!-- ===== Projects ===== -->
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">PhD Student</div>
+        <h4>Gautam Siddharth Kashyap</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">PhD Student</div>
+        <h4>Kaixuan Ren (Victor)</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">MRes Student</div>
+        <h4>Utsav Maskey</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">MRes Student</div>
+        <h4>Afrozah Nadeem</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">MRes Student</div>
+        <h4>Juan (Ada) Ren</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+    <div class="person">
+      <div class="profile-pic" style="background-image:url('');"></div>
+      <div class="person-info">
+        <div class="role">MRes Student</div>
+        <h4>Yiran Zhang (Grant)</h4>
+        <p>Macquarie University, Australia</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ===== Projects ===== 
   <section id="projects">
     <h2 class="section-title">Projects & Resources <small>(tools, datasets, demos)</small></h2>
     <div class="grid grid-3">
@@ -404,32 +583,216 @@
         <p><a href="#">Project page ↗</a></p>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- ===== Publications ===== -->
-  <section id="publications">
-    <h2 class="section-title">Recent Publications <small>(sample layout)</small></h2>
-    <ul class="pub-list">
-      <li class="pub-item">
-        <div class="venue">EMNLP 2025</div>
-        <strong>MetaQA: Multi-Agent Meta-Reasoning for Question Answering</strong><br />
-        <span class="muted">A. Author, B. Author, C. Author</span>
-      </li>
-      <li class="pub-item">
-        <div class="venue">ACL 2025 (Findings)</div>
-        <strong>CROSS-ALIGN+: Multimodal Abuse Detection with Cultural Grounding</strong><br />
-        <span class="muted">A. Author, B. Author</span>
-      </li>
-      <li class="pub-item">
-        <div class="venue">NAACL 2024</div>
-        <strong>TrinityX: Mixture of Calibrated Experts for LLM Alignment</strong><br />
-        <span class="muted">A. Author, B. Author</span>
-      </li>
-    </ul>
-    <!-- TODO: you can auto-generate this from BibTeX if you move to Jekyll/Hugo -->
-  </section>
+<section id="publications" style="background:#fffafc;">
+  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:2rem;">
+    Recent Publications
+  </h2>
 
-  <!-- ===== News ===== -->
+  <style>
+    .pub-section {
+      max-width: 1100px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1rem;
+      font-family: 'Nunito Sans', sans-serif;
+    }
+    .pub-subtitle {
+      color: #C1272D;
+      font-size: 1.3rem;
+      font-weight: 600;
+      font-family: 'Poppins', sans-serif;
+      margin-bottom: 1rem;
+      border-left: 4px solid #C1272D;
+      padding-left: 0.6rem;
+    }
+    .pub-list {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 1rem;
+    }
+    .pub-item {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+      border: 1px solid #f0f0f0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .pub-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 16px rgba(193,39,45,0.15);
+    }
+    .pub-item strong {
+      color: #2b2b2b;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+    .venue {
+      color: #C1272D;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+      font-weight: 600;
+    }
+    .muted {
+      color: #5b3a3a;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    i {
+      color: #C1272D;
+    }
+  </style>
+
+  <!-- === EMNLP 2025 === -->
+  <div class="pub-section">
+    <div class="pub-subtitle">EMNLP 2025</div>
+    <ul class="pub-list">
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Main 2025</div>
+        Kashyap, Gautam Siddharth, Mark Dras, and Usman Naseem. 
+        <i>“Too Helpful, Too Harmless, Too Honest or Just Right?”</i> 
+        <span class="muted">arXiv preprint arXiv:2509.08486 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Main 2025</div>
+        Zhong, Jiayou, Anudeex Shetty, Chao Jia, Xuanrui Lin, and Usman Naseem. 
+        <i>“Pluralistic Alignment for Healthcare: A Role-Driven Framework.”</i> 
+        <span class="muted">arXiv preprint arXiv:2509.10685 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Findings 2025</div>
+        Zhang, Zhihao, Yiran Zhang, Xiyue Zhou, Liting Huang, Imran Razzak, Preslav Nakov, and Usman Naseem. 
+        <i>“From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation.”</i> 
+        <span class="muted">arXiv preprint arXiv:2505.18685 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Findings 2025</div>
+        Chandna, Bhavik, Mariam Aboujenane, and Usman Naseem. 
+        <i>“ExtremeAIGC: Benchmarking LMM Vulnerability to AI-Generated Extremist Content.”</i> 
+        <span class="muted">arXiv preprint arXiv:2503.09964 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Findings 2025</div>
+        Maskey, Utsav, Chencheng Zhu, and Usman Naseem. 
+        <i>“Benchmarking Large Language Models for Cryptanalysis and Mismatched-Generalization.”</i> 
+        <span class="muted">arXiv preprint arXiv:2505.24621 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        <div class="venue">EMNLP Findings 2025</div>
+        Zhang, Yiran, Mo Wang, Xiaoyang Li, Kaixuan Ren, Chencheng Zhu, and Usman Naseem. 
+        <i>“TurnBench-MS: A Benchmark for Evaluating Multi-Turn, Multi-Step Reasoning in Large Language Models.”</i> 
+        <span class="muted">arXiv preprint arXiv:2506.01341 (2025).</span>
+      </li>
+
+    </ul>
+  </div>
+
+  <!-- === CASE @ RANLP 2025 === -->
+  <div class="pub-section">
+    <div class="pub-subtitle">CASE @ RANLP 2025</div>
+    <ul class="pub-list">
+
+      <li class="pub-item">
+        <div class="venue">CASE@RANLP 2025 (Best Paper Award)</div>
+        Nadeem, Afrozah, Mark Dras, and Usman Naseem. 
+        <i>“Steering Towards Fairness: Mitigating Political Bias in LLMs.”</i> 
+        <span class="muted">arXiv preprint arXiv:2508.08846 (2025).</span>
+      </li>
+
+    </ul>
+  </div>
+
+  <!-- === ACL 2025 === -->
+  <div class="pub-section">
+    <div class="pub-subtitle">ACL 2025</div>
+    <ul class="pub-list">
+
+      <li class="pub-item">
+        <div class="venue">ACL 2025</div>
+        Shetty, Anudeex, Amin Beheshti, Mark Dras, and Usman Naseem. 
+        <i>“VITAL: A New Dataset for Benchmarking Pluralistic Alignment in Healthcare.”</i> 
+        <span class="muted">arXiv preprint arXiv:2502.13775 (2025).</span>
+      </li>
+
+    </ul>
+  </div>
+
+  <!-- === Preprints & Under Review === -->
+  <div class="pub-section">
+    <div class="pub-subtitle">Preprints & Under Review</div>
+    <ul class="pub-list">
+
+      <li class="pub-item">
+        Kashyap, Gautam Siddharth, Mark Dras, and Usman Naseem. 
+        <i>“We Think, Therefore We Align LLMs to Helpful, Harmless and Honest Before They Go Wrong.”</i> 
+        <span class="muted">arXiv preprint arXiv:2509.22510 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Ren, Kaixuan, Preslav Nakov, and Usman Naseem. 
+        <i>“DUAL-Bench: Measuring Over-Refusal and Robustness in Vision-Language Models.”</i> 
+        <span class="muted">arXiv preprint arXiv:2510.10846 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Maskey, Utsav, Mark Dras, and Usman Naseem. 
+        <i>“Steering Over-Refusals Towards Safety in Retrieval Augmented Generation.”</i> 
+        <span class="muted">arXiv preprint arXiv:2510.10452 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Maskey, Utsav, Sumit Yadav, Mark Dras, and Usman Naseem. 
+        <i>“SafeConstellations: Steering LLM Safety to Reduce Over-Refusals Through Task-Specific Trajectory.”</i> 
+        <span class="muted">arXiv preprint arXiv:2508.11290 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Maskey, Utsav, Mark Dras, and Usman Naseem. 
+        <i>“Should LLM Safety Be More Than Refusing Harmful Instructions?”</i> 
+        <span class="muted">arXiv preprint arXiv:2506.02442 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Ren, Juan, Mark Dras, and Usman Naseem. 
+        <i>“Seeing the Threat: Vulnerabilities in Vision-Language Models to Adversarial Attack.”</i> 
+        <span class="muted">arXiv preprint arXiv:2505.21967 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Zhang, Yiran, Mark Dras, and Usman Naseem. 
+        <i>“CogMem: A Cognitive Memory Architecture for Sustained Multi-Turn Reasoning in Large Language Models.”</i> 
+        <span class="muted">Under review at ACL ARR (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Nadeem, Afrozah, Mark Dras, and Usman Naseem. 
+        <i>“Probing Politico-Economic Bias in Multilingual Large Language Models: A Cultural Analysis of Low-Resource Pakistani Languages.”</i> 
+        <span class="muted">arXiv preprint arXiv:2506.00068 (2025).</span>
+      </li>
+
+      <li class="pub-item">
+        Bhandari, Pranav, Nicolas Fay, Michael Wise, Amitava Datta, Stephanie Meek, Usman Naseem, and Mehwish Nasim. 
+        <i>“Can LLM Agents Maintain a Persona in Discourse?”</i> 
+        <span class="muted">arXiv preprint arXiv:2502.11843 (2025).</span>
+      </li>
+
+    </ul>
+  </div>
+
+</section>
+
+
+  <!-- ===== News ===== 
   <section id="news">
     <h2 class="section-title">News & Events</h2>
     <div class="grid">
@@ -446,33 +809,105 @@
         <p class="muted">MM-Health misinformation dataset now public.</p>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- ===== Contact ===== -->
-  <section id="contact">
-    <h2 class="section-title">Contact</h2>
-    <p>
-      For collaboration, student supervision, or dataset access, please contact:
-    </p>
-    <p>
-      <strong>nlp-group@your-institute.edu</strong><br />
-      <span class="muted">School of Computing, Your University, City, Country</span>
-    </p>
-  </section>
+  <!-- ===== Contact ===== -->
+<section id="contact" style="background:#fffafc;">
+  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:1.5rem;">
+    Contact
+  </h2>
 
-  <!-- ===== Footer ===== -->
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <h3>NLP & LLMs Group</h3>
-        <p>Research on natural language understanding, generation, and safe deployment of LLMs.</p>
+  <p style="text-align:center; color:#4b1d26; font-family:'Nunito Sans',sans-serif; font-size:1rem; margin-bottom:1.5rem;">
+
+  </p>
+
+  <div style="display:flex; justify-content:center; margin-bottom:1.5rem;">
+    <div class="person" style="
+      display:flex;
+      align-items:center;
+      gap:1rem;
+      background:#fff;
+      border-radius:20px;
+      padding:1rem 1.3rem;
+      border:1px solid #f0f0f0;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+      max-width:400px;
+      transition:transform 0.3s ease, box-shadow 0.3s ease;
+      font-family:'Nunito Sans',sans-serif;">
+      
+      <div class="profile-pic" style="
+        width:60px;
+        height:60px;
+        border-radius:50%;
+        background:#f8d7da;
+        border:2px solid #C1272D;
+        background-image:url('');
+        background-size:cover;
+        background-position:center;
+        flex-shrink:0;">
       </div>
-      <div>
-        <p>© <span id="year"></span> NLP & LLMs Group. All rights reserved.</p>
-        <p><a href="#top">Back to top ↑</a></p>
+
+      <div class="person-info">
+        <div class="role" style="color:#C1272D; font-size:0.85rem; text-transform:uppercase; font-weight:600; margin-bottom:0.2rem;">
+          Faculty Lead
+        </div>
+        <h4 style="margin:0; color:#2b2b2b; font-family:'Poppins',sans-serif; font-size:1.05rem;">
+          Dr. Usman Naseem
+        </h4>
+        <p style="margin:0; color:#5b3a3a; font-size:0.92rem;">Macquarie University, Australia</p>
+        <p style="margin:0.2rem 0 0; color:#C1272D; font-weight:600; font-size:0.9rem;">
+          📧 usman.naseem@mq.edu.au
+        </p>
       </div>
     </div>
-  </footer>
+  </div>
+
+  <p style="text-align:center; font-size:0.95rem; color:#5b3a3a; font-family:'Nunito Sans',sans-serif;">
+    <strong>School of Computing, Macquarie University, Sydney, NSW 2113, Australia</strong>
+  </p>
+</section>
+
+
+  <!-- ===== Footer ===== -->
+<footer style="background:#fff0f1; padding:1.8rem 0; border-top:2px solid #f3c8cb;">
+  <div class="footer-inner" style="
+    max-width:1100px;
+    margin:0 auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 1rem;
+    font-family:'Nunito Sans',sans-serif;">
+    
+    <div style="flex:1; min-width:280px; margin-bottom:1rem;">
+      <h3 style="color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:0.4rem;">
+        Social NLP Group
+      </h3>
+      <p style="color:#5b3a3a; font-size:0.95rem; margin:0;">
+       
+      </p>
+    </div>
+
+    <div style="text-align:right; flex:1; min-width:260px;">
+      <p style="color:#4b1d26; font-size:0.9rem; margin:0;">
+        © <span id="year"></span> Social NLP Group, Macquarie University. All rights reserved.
+      </p>
+      <p style="margin-top:0.3rem;">
+        <a href="#top" style="text-decoration:none; color:#C1272D; font-weight:600; transition:color 0.3s;">
+          Back to top ↑
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // Auto-update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
 
   <script>
     // set current year in footer
