@@ -434,6 +434,7 @@
 
 
   <!-- ===== People ===== -->
+<!-- ===== People ===== -->
 <section id="people" style="background:#fffafc;">
   <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:2rem;">
     People
@@ -448,6 +449,7 @@
       margin: 0 auto;
       padding: 0 1rem 2rem;
     }
+
     .person {
       display: flex;
       align-items: center;
@@ -460,23 +462,27 @@
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       font-family: 'Nunito Sans', sans-serif;
     }
+
     .person:hover {
       transform: translateY(-5px);
       box-shadow: 0 8px 16px rgba(193,39,45,0.15);
     }
+
     .profile-pic {
       width: 55px;
       height: 55px;
       border-radius: 50%;
-      background: #f8d7da; /* light red placeholder */
+      background: #f8d7da;
       flex-shrink: 0;
       border: 2px solid #C1272D;
       background-size: cover;
       background-position: center;
     }
+
     .person-info {
       flex: 1;
     }
+
     .role {
       color: #C1272D;
       font-size: 0.8rem;
@@ -485,17 +491,42 @@
       margin-bottom: 0.2rem;
       letter-spacing: 0.05em;
     }
+
     .person-info h4 {
       margin: 0 0 0.1rem;
       font-family: 'Poppins', sans-serif;
       color: #2b2b2b;
       font-size: 1.05rem;
     }
+
     .person-info p {
       color: #5b3a3a;
       font-size: 0.9rem;
       line-height: 1.4;
       margin: 0;
+    }
+
+    /* Scholar link style */
+    .scholar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 0.3rem;
+      font-size: 0.9rem;
+      color: #C1272D;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .scholar-link img {
+      width: 16px;
+      height: 16px;
+      object-fit: contain;
+    }
+
+    .scholar-link:hover {
+      color: #a92026;
+      text-decoration: underline;
     }
   </style>
 
@@ -507,6 +538,9 @@
         <div class="role">Faculty Lead</div>
         <h4>Dr. Usman Naseem</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=61Ou1P8AAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -516,6 +550,9 @@
         <div class="role">PhD Student</div>
         <h4>Gautam Siddharth Kashyap</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=p8cdsVoAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -525,6 +562,9 @@
         <div class="role">PhD Student</div>
         <h4>Kaixuan Ren (Victor)</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=dypNimYAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -534,6 +574,9 @@
         <div class="role">MRes Student</div>
         <h4>Utsav Maskey</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=NeR5aJUAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -543,6 +586,9 @@
         <div class="role">MRes Student</div>
         <h4>Afrozah Nadeem</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=zAlROqYAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -552,6 +598,9 @@
         <div class="role">MRes Student</div>
         <h4>Juan (Ada) Ren</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="#" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
@@ -561,11 +610,15 @@
         <div class="role">MRes Student</div>
         <h4>Yiran Zhang (Grant)</h4>
         <p>Macquarie University, Australia</p>
+        <a class="scholar-link" href="https://scholar.google.com/citations?hl=en&user=N3V3husAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+          <img src="docs/scholar.png" alt="Scholar Icon">Google Scholar
+        </a>
       </div>
     </div>
 
   </div>
 </section>
+
 
 
   <!-- ===== Projects ===== 
