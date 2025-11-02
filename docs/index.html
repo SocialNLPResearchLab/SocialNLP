@@ -351,7 +351,8 @@
     </div>
   </div>
 </section>
-  <!-- ===== Research Areas ===== -->
+  
+    <!-- ===== Research Areas ===== -->
 <section id="research" style="background: linear-gradient(180deg, #fff6f7 0%, #fdfbff 50%, #f8fff9 100%);">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
 
@@ -362,7 +363,7 @@
   <style>
     .research-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.5rem;
       max-width: 1100px;
       margin: 0 auto;
@@ -387,54 +388,87 @@
 
     .research-card h3 {
       margin-top: 0;
-      color: #C1272D; /* vibrant red */
-      font-size: 1.25rem;
+      color: #C1272D;
+      font-size: 1.35rem;
       font-family: 'Poppins', sans-serif;
       letter-spacing: 0.3px;
     }
 
     .research-card p {
-      color: #5b3a3a; /* softer text red-brown tone */
-      font-size: 0.96rem;
+      color: #5b3a3a;
+      font-size: 0.95rem;
       line-height: 1.55;
       margin-top: 0.5rem;
     }
 
-    .research-card i {
-      color: #D94F4F; /* lighter red accent */
+    .research-sublist {
+      margin-top: 0.8rem;
+      padding-left: 1.2rem;
+      font-size: 0.93rem;
+      color: #5b3a3a;
+      line-height: 1.5;
+    }
+
+    .research-sublist li {
+      margin-bottom: 0.4rem;
+      list-style-type: "— ";
+    }
+
+    .research-sublist i {
+      color: #C1272D;
       font-style: italic;
       font-weight: 500;
     }
   </style>
 
   <div class="research-grid">
+
+    <!-- === AI Alignment === -->
     <div class="research-card">
-      <h3>HHH Framework</h3>
-      <p>The foundation of alignment that ensures models are <i>helpful</i>, <i>harmless</i>, and <i>honest</i>.</p>
+      <h3>AI Alignment</h3>
+      <p>
+        Advancing methods to align LLMs with human values, and preferences.
+      </p>
+      <ul class="research-sublist">
+        <li><i>Value Alignment</i> — Ensuring models act in ways consistent with human ethics, integrity, and the <b>HHH</b> principles (Helpful, Harmless, Honest). Also, reflecting diverse cultural and moral perspectives beyond a single worldview.</li>
+        <li><i>Safety Alignment</i> — Developing defenses against <b>jailbreaks</b>, <b>adversarial attacks</b>, and unsafe content generation.</li>
+        <li><i>Reasoning Alignment</i> — Promoting <b>logical consistency</b>, factual grounding, and transparent reasoning chains to minimize hallucinations.</li>
+        <li><i>Cultural Alignment</i> — Embedding diverse <b>moral and social perspectives</b> to ensure global inclusivity and fairness in LLM behavior.</li>
+      </ul>
     </div>
+
+    <!-- === NLP for Social Good === -->
     <div class="research-card">
-      <h3>Safety Alignment</h3>
-      <p>Protects models from <i>attacks</i>, <i>jailbreaks</i>, and <i>adversarial manipulation</i>.</p>
+      <h3>NLP for Social Good</h3>
+      <p>
+        Applying NLP technologies to enhance societal welfare, inclusivity, and equitable access to information across diverse communities.
+      </p>
+      <ul class="research-sublist">
+        <li><i>Healthcare NLP</i> — Combating misinformation and supporting public health communication through evidence-grounded LLMs.</li>
+        <li><i>Low-Resource Languages</i> — Developing inclusive datasets and language tools for under-represented regions.</li>
+        <li><i>Climate & Crisis Communication</i> — Enabling real-time, multilingual information flow during emergencies and disasters.</li>
+        <li><i>Social Policy & Governance</i> — Using NLP to analyze policy debates, improve transparency, and support civic participation.</li>
+        <li><i>Accessibility Technologies</i> — designing AI systems that assist users with disabilities through adaptive, human-centric language interfaces.</li>
+      </ul>
     </div>
+
+    <!-- === Online Trust and Safety === -->
     <div class="research-card">
-      <h3>Reasoning Alignment</h3>
-      <p>Ensures the model’s <i>chain of thought</i> and <i>logic</i> remain consistent, grounded, and free from hallucinations.</p>
+      <h3>Online Trust and Safety</h3>
+      <p>
+        Building transparent, interpretable, and ethically aware AI systems that preserve trust and mitigate online harms at scale.
+      </p>
+      <ul class="research-sublist">
+        <li><i>Misinformation Detection</i> — Identifying and explaining false or AI-generated content across text and media.</li>
+        <li><i>Toxicity & Abuse Prevention</i> — Detecting hate speech, harassment, and coordinated manipulation campaigns.</li>
+        <li><i>Content Moderation</i> — Aligning automated filters with community guidelines and global cultural norms.</li>
+        <li><i>Trustworthy Agents</i> — Designing accountable conversational models with auditability and user-level transparency.</li>
+        <li><i>Digital Ethics & Governance</i> — Studying frameworks for responsible deployment of LLMs in social platforms and information ecosystems.</li>
+      </ul>
     </div>
-    <div class="research-card">
-      <h3>Bias & Fairness</h3>
-      <p>Addresses <i>social</i>, <i>cultural</i>, and <i>demographic biases</i> embedded in training data.</p>
-    </div>
-    <div class="research-card">
-      <h3>Pluralistic Alignment</h3>
-      <p>Incorporates diverse <i>cultural</i> and <i>moral perspectives</i> rather than a single worldview.</p>
-    </div>
-    <div class="research-card">
-      <h3>Tools, Datasets & Benchmarks</h3>
-      <p>Open datasets, evaluation suites, and shared tasks that promote transparent alignment research.</p>
-    </div>
+
   </div>
 </section>
-
 
 
 <!-- ===== People ===== -->
