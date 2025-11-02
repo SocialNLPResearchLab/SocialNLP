@@ -473,18 +473,28 @@
 
 <!-- ===== People ===== -->
 <section id="people" style="background:#fffafc;">
-  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:2rem;">
+  <h2 class="section-title" style="text-align:center; font-size:1.9rem; color:#C1272D; font-family:'Poppins',sans-serif; margin-bottom:1.5rem;">
     People
   </h2>
 
   <style>
+    .people-category {
+      text-align:center;
+      font-size:1.2rem;
+      color:#C1272D;
+      font-family:'Poppins',sans-serif;
+      margin:2rem 0 1rem;
+      letter-spacing:0.5px;
+      text-transform:uppercase;
+    }
+
     .people-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1.2rem;
       max-width: 1100px;
       margin: 0 auto;
-      padding: 0 1rem 2rem;
+      padding: 0 1rem 1rem;
     }
 
     .person {
@@ -543,22 +553,20 @@
       margin: 0;
     }
 
-    /* Icon links container */
     .social-links {
       display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-top: 0.4rem;
+      gap: 10px;
+      margin-top: 0.3rem;
     }
 
     .social-link {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.9rem;
+      gap: 5px;
       color: #C1272D;
-      text-decoration: none;
       font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
     }
 
     .social-link img {
@@ -573,9 +581,10 @@
     }
   </style>
 
-  <div class="people-list">
-
-    <div class="person">
+  <!-- ===== Faculty Lead ===== -->
+  <h3 class="people-category">Faculty Lead</h3>
+  <div style="display:flex; justify-content:center; max-width:800px; margin:0 auto 1rem;">
+    <div class="person" style="max-width:420px; width:100%;">
       <div class="profile-pic" style="background-image:url('U1.png');"></div>
       <div class="person-info">
         <div class="role">Faculty Lead</div>
@@ -591,7 +600,12 @@
         </div>
       </div>
     </div>
+  </div>
 
+  <!-- ===== HDR @ SocialNLP ===== -->
+  <h3 class="people-category">HDR @ SocialNLP</h3>
+  <div class="people-list">
+    
     <div class="person">
       <div class="profile-pic" style="background-image:url('G.png');"></div>
       <div class="person-info">
@@ -694,6 +708,38 @@
       </div>
     </div>
 
+  </div>
+
+
+  <!-- ===== RA @ SocialNLP ===== -->
+  <h3 class="people-category">RA @ SocialNLP</h3>
+  <div class="affiliated-list">
+    <ul>
+      <li>Rafiq Ali</li>
+      <li>Harsh Joshi</li>
+      <li>Niharika Jain</li>
+      <li>Ebad Shabbir</li>
+      <li>Rahik Ahmed</li>
+    </ul>
+  </div>
+
+  <!-- ===== Affiliated with @ SocialNLP ===== -->
+  <h3 class="people-category">Affiliated with @ SocialNLP</h3>
+  <div class="affiliated-list">
+    <ul>
+      <li>Lingfeng Zhong — co-advisor at MQ</li>
+      <li>Abid Ali — co-advisor at MQ</li>
+      <li>Saleh Afzoon — at MQ</li>
+      <li>Pranav Bhandari — co-advisor at UWA</li>
+      <li>Ahmed Abbasi — co-advisor at JCU</li>
+      <li>Muhammad Islam — co-advisor at JCU</li>
+      <li>Shuchang Ye — co-advisor at USYD</li>
+      <li>Yongpei Ma — co-advisor at USYD</li>
+      <li>Pengyu Wang — co-advisor at USYD</li>
+      <li>Yupeng Zhang — co-advisor at USYD</li>
+      <li>Qixuan Hu — co-advisor at USYD</li>
+      <li>Xiao Wang — co-advisor at USYD</li>
+    </ul>
   </div>
 </section>
 
